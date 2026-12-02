@@ -3,15 +3,12 @@
  * and Brand Guidelines. Keep in sync if the client updates those documents.
  */
 
-// TODO: No domain or phone number was supplied in the briefing/knowledge
-// documents. The domain below is an intentionally obvious placeholder —
-// replace before launch, do not treat as a real contact detail.
 export const site = {
   name: "Natalia Saslawski",
   tagline: "Executive Search & Talent Advisory",
   locationShort: "Frankfurt am Main",
   region: "Deutschland / DACH",
-  url: "https://www.ihre-domain-platzhalter.de",
+  url: "https://natalia-saslawski.de",
   email: "kontakt@natalia-saslawski.de",
 } as const;
 

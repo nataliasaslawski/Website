@@ -22,8 +22,7 @@ restart `npm run dev` — `npm run build` always regenerates CSS correctly.
 - `src/components/ui/` — generic building blocks (Button, Container, Eyebrow, Faq).
 - `src/components/layout/` — header/footer.
 - `src/components/home/`, `src/components/contact/` — page-specific sections.
-- `src/lib/content.ts` — site-wide constants (nav, CTAs, **placeholder**
-  domain/email — see TODO below).
+- `src/lib/content.ts` — site-wide constants (nav, CTAs, domain, email).
 - `src/lib/images.ts` — central image registry. **To swap a placeholder photo
   for a real one: replace the file in `public/images/...` (or add a new file)
   and update the path in this one file** — no page/component code changes needed.
@@ -58,11 +57,6 @@ This repo includes a `netlify.toml` (build command, Node version, and the
 
 ## Known placeholders — still to resolve before launch
 
-- **Domain**: `src/lib/content.ts` still has a placeholder `url`
-  (`ihre-domain-platzhalter.de`) — the Datenschutzerklärung/Impressum
-  reference `www.natalia-saslawski.de` and `kontakt@natalia-saslawski.de`;
-  once the real domain is confirmed and connected in Netlify, update
-  `site.url` to match.
 - **Photography**: most sections use real client photos
   (`public/images/portraits/`); `home.methodAccent` and both `insights.*`
   images still use the moodboard placeholders (`public/images/moodboard/`).

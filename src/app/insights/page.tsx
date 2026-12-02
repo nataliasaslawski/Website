@@ -7,6 +7,7 @@ import { images } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Insights",
+  alternates: { canonical: "/insights" },
   description:
     "Fachliche Beiträge zu Executive Search, Recruiting, Talent Acquisition und Suchstrategien.",
 };

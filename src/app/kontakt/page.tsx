@@ -8,6 +8,7 @@ import { site } from "@/lib/content";
 
 export const metadata: Metadata = {
   title: "Kontakt",
+  alternates: { canonical: "/kontakt" },
   description:
     "Unverbindliches Erstgespräch vereinbaren, Rückruf anfragen oder direkt Kontakt aufnehmen.",
 };

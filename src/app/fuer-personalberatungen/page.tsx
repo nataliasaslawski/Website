@@ -7,6 +7,7 @@ import { images } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Für Personalberatungen",
+  alternates: { canonical: "/fuer-personalberatungen" },
   description:
     "Seniorige externe Search-Projektunterstützung für Personalberatungen und Executive-Search-Boutiquen – Research, Sourcing, Direktansprache und Projektsteuerung.",
 };

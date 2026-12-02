@@ -7,6 +7,7 @@ import { images } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Für Unternehmen",
+  alternates: { canonical: "/fuer-unternehmen" },
   description:
     "Executive & Professional Search für Unternehmen – Suchstrategie, Marktanalyse, Research, Direktansprache und Kandidatenbewertung für anspruchsvolle Fach-, Führungs- und Schlüsselpositionen.",
 };

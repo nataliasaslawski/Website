@@ -35,7 +35,6 @@ export const metadata: Metadata = {
   },
   description:
     "Executive Search & Talent Advisory für anspruchsvolle Schlüsselpositionen – strategische und persönliche Begleitung bei Suchstrategie, Marktanalyse, Research und Direktansprache. Frankfurt am Main / DACH.",
-  alternates: { canonical: "/" },
   openGraph: {
     type: "website",
     locale: "de_DE",

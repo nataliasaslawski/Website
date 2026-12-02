@@ -4,6 +4,7 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 
 export const metadata: Metadata = {
   title: "Datenschutz",
+  alternates: { canonical: "/datenschutz" },
   robots: { index: false, follow: true },
 };
 
@@ -38,7 +39,7 @@ export default function DatenschutzPage() {
               <br />
               E-Mail: kontakt@natalia-saslawski.de
               <br />
-              Website: www.natalia-saslawski.de
+              Website: natalia-saslawski.de
             </p>
           </div>
 

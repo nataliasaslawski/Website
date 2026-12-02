@@ -4,6 +4,7 @@ import { Eyebrow } from "@/components/ui/Eyebrow";
 
 export const metadata: Metadata = {
   title: "Impressum",
+  alternates: { canonical: "/impressum" },
   robots: { index: false, follow: true },
 };
 

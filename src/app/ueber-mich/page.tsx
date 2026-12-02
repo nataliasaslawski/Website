@@ -8,6 +8,7 @@ import { images } from "@/lib/images";
 
 export const metadata: Metadata = {
   title: "Über mich",
+  alternates: { canonical: "/ueber-mich" },
   description:
     "Natalia Saslawski – rund 15 Jahre Erfahrung in Personalberatung, Professional und Executive Search sowie Inhouse Talent Acquisition.",
 };
